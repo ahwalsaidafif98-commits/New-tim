@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:smithing_trim",
-  "template": "kristalvoid:kristal_armor_trim_smithing_template",
-  "base": "#minecraft:trimmable_armor",
-  "addition": "#minecraft:trim_materials",
-  "pattern": "kristalvoid:kristal"
-}

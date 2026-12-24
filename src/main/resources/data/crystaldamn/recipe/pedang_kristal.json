@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "C",
+    "S"
+  ],
+  "key": {
+    "C": "crystaldamn:pecahan_kristal",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "crystaldamn:pedang_kristal",
+    "count": 1
+  }
+}

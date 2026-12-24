@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "id": "kristalvoid",
+  "id": "crystaldamn",
   "version": "${version}",
-  "name": "Kristal Void",
+  "name": "Crystal Damn",
   "description": "Biome kristal di The End, senjata kristal, dan armor trim baru.",
-  "icon": "assets/kristalvoid/icon.png",
+  "icon": "assets/crystaldamn/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.contoh.kristalvoid.KristalVoid"
+      "com.contoh.crystaldamn.CrystalDamn"
     ]
   },
   "depends": {

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DTD",
+    "DED",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "T": "crystaldamn:kristal_armor_trim_smithing_template",
+    "E": "minecraft:end_stone"
+  },
+  "result": {
+    "id": "crystaldamn:kristal_armor_trim_smithing_template",
+    "count": 2
+  }
+}

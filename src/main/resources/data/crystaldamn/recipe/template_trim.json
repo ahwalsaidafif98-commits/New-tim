@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "CEC",
+    " C "
+  ],
+  "key": {
+    "C": "crystaldamn:pecahan_kristal",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "crystaldamn:kristal_armor_trim_smithing_template",
+    "count": 1
+  }
+}
