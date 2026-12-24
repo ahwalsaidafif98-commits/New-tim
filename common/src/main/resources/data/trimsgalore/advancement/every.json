@@ -1,0 +1,80 @@
+{
+	"parent": "trimsgalore:portal",
+	"display": {
+		"icon": {
+			"id": "minecraft:netherite_chestplate",
+			"components": {
+				"trimsgalore:trim": {
+					"pattern": "minecraft:silence",
+					"palette": {"type": "none"},
+					"style": "trimsgalore:pulsing"
+				}
+			}
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.every.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.every.description"
+		},
+		"frame": "challenge"
+	},
+	"criteria": {
+		"slime": {
+			"trigger": "trimsgalore:grind_dust",
+			"conditions": {
+				"styles": [
+					"trimsgalore:slime"
+				]
+			}
+		},
+		"pulsing": {
+			"trigger": "trimsgalore:grind_dust",
+			"conditions": {
+				"styles": [
+					"trimsgalore:pulsing"
+				]
+			}
+		},
+		"twinkling": {
+			"trigger": "trimsgalore:grind_dust",
+			"conditions": {
+				"styles": [
+					"trimsgalore:twinkling"
+				]
+			}
+		},
+		"magmatic": {
+			"trigger": "trimsgalore:grind_dust",
+			"conditions": {
+				"styles": [
+					"trimsgalore:magmatic"
+				]
+			}
+		},
+		"echoing": {
+			"trigger": "trimsgalore:grind_dust",
+			"conditions": {
+				"styles": [
+					"trimsgalore:echoing"
+				]
+			}
+		},
+		"gateway": {
+			"trigger": "trimsgalore:grind_dust",
+			"conditions": {
+				"styles": [
+					"trimsgalore:gateway"
+				]
+			}
+		},
+		"voided": {
+			"trigger": "trimsgalore:grind_dust",
+			"conditions": {
+				"styles": [
+					"trimsgalore:voided"
+				]
+			}
+		}
+	}
+}

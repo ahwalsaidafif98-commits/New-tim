@@ -1,0 +1,57 @@
+{
+	"additive": "minecraft:blaze_powder",
+	"special": true,
+	"effect": {
+		"type": "trimsgalore:pulsing"
+	},
+	"params": {
+		"period_ticks": {
+			"type": "int",
+			"min": 4,
+			"max": 2400,
+			"default": 40
+		},
+		"mode": {
+			"type": "enum",
+			"values": [
+				"slide",
+				"fade"
+			],
+			"default": "slide"
+		},
+		"past_darkest": {
+			"type": "enum",
+			"values": [
+				"hold",
+				"loop"
+			],
+			"default": "hold"
+		},
+		"smooth": {
+			"type": "int",
+			"min": 0,
+			"max": 1,
+			"default": 1
+		},
+		"stops": {
+			"type": "stops",
+			"max": 16
+		},
+		"curve": {
+			"type": "curve",
+			"max": 16
+		},
+		"color_fade": {
+			"type": "enum",
+			"values": [
+				"step",
+				"linear",
+				"smooth"
+			],
+			"default": "step"
+		}
+	},
+	"description": {
+		"translate": "trimsgalore.style.pulsing"
+	}
+}

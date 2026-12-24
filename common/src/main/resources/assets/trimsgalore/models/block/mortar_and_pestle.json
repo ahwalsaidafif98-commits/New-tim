@@ -1,0 +1,175 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "minecraft:block/deepslate_tiles",
+		"bowl": "minecraft:block/deepslate_tiles"
+	},
+	"elements": [
+		{
+			"name": "base",
+			"from": [
+				3,
+				0,
+				3
+			],
+			"to": [
+				13,
+				1,
+				13
+			],
+			"faces": {
+				"north": {
+					"texture": "#bowl"
+				},
+				"south": {
+					"texture": "#bowl"
+				},
+				"east": {
+					"texture": "#bowl"
+				},
+				"west": {
+					"texture": "#bowl"
+				},
+				"up": {
+					"texture": "#bowl"
+				},
+				"down": {
+					"texture": "#bowl",
+					"cullface": "down"
+				}
+			}
+		},
+		{
+			"name": "north wall",
+			"from": [
+				3,
+				1,
+				3
+			],
+			"to": [
+				13,
+				5,
+				4
+			],
+			"faces": {
+				"north": {
+					"texture": "#bowl"
+				},
+				"south": {
+					"texture": "#bowl"
+				},
+				"east": {
+					"texture": "#bowl"
+				},
+				"west": {
+					"texture": "#bowl"
+				},
+				"up": {
+					"texture": "#bowl"
+				},
+				"down": {
+					"texture": "#bowl"
+				}
+			}
+		},
+		{
+			"name": "south wall",
+			"from": [
+				3,
+				1,
+				12
+			],
+			"to": [
+				13,
+				5,
+				13
+			],
+			"faces": {
+				"north": {
+					"texture": "#bowl"
+				},
+				"south": {
+					"texture": "#bowl"
+				},
+				"east": {
+					"texture": "#bowl"
+				},
+				"west": {
+					"texture": "#bowl"
+				},
+				"up": {
+					"texture": "#bowl"
+				},
+				"down": {
+					"texture": "#bowl"
+				}
+			}
+		},
+		{
+			"name": "west wall",
+			"from": [
+				3,
+				1,
+				4
+			],
+			"to": [
+				4,
+				5,
+				12
+			],
+			"faces": {
+				"north": {
+					"texture": "#bowl"
+				},
+				"south": {
+					"texture": "#bowl"
+				},
+				"east": {
+					"texture": "#bowl"
+				},
+				"west": {
+					"texture": "#bowl"
+				},
+				"up": {
+					"texture": "#bowl"
+				},
+				"down": {
+					"texture": "#bowl"
+				}
+			}
+		},
+		{
+			"name": "east wall",
+			"from": [
+				12,
+				1,
+				4
+			],
+			"to": [
+				13,
+				5,
+				12
+			],
+			"faces": {
+				"north": {
+					"texture": "#bowl"
+				},
+				"south": {
+					"texture": "#bowl"
+				},
+				"east": {
+					"texture": "#bowl"
+				},
+				"west": {
+					"texture": "#bowl"
+				},
+				"up": {
+					"texture": "#bowl"
+				},
+				"down": {
+					"texture": "#bowl"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"block.dust_tuner.craft": {
+		"subtitle": "subtitles.trimsgalore.dust_tuner.craft",
+		"sounds": ["minecraft:ui/loom/take_result1", "minecraft:ui/loom/take_result2"]
+	},
+	"block.dust_tuner.craft_chime": {
+		"subtitle": "subtitles.trimsgalore.dust_tuner.craft",
+		"sounds": [
+			{"name": "minecraft:block/amethyst/resonate1", "volume": 0.6, "pitch": 1.2},
+			{"name": "minecraft:block/amethyst/resonate2", "volume": 0.6, "pitch": 1.2}
+		]
+	},
+	"block.trimming_station.write": {
+		"subtitle": "subtitles.trimsgalore.trimming_station.write",
+		"sounds": ["minecraft:ui/cartography_table/drawmap1", "minecraft:ui/cartography_table/drawmap2"]
+	}
+}

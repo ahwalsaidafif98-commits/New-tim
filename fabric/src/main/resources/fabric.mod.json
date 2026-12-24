@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "trimsgalore",
+	"version": "${version}",
+	"name": "Trims Galore",
+	"description": "Overhauls armor trims: new patterns and materials, a trim rendering overhaul, and more trim functionality.",
+	"authors": [
+		"Mackle449"
+	],
+	"contact": {
+		"sources": "https://github.com/Mackle449/trims-galore"
+	},
+	"license": "MIT",
+	"icon": "assets/trimsgalore/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.mackle449.trimsgalore.fabric.TrimsGaloreFabric"
+		],
+		"client": [
+			"io.github.mackle449.trimsgalore.fabric.TrimsGaloreFabricClient"
+		]
+	},
+	"accessWidener": "trimsgalore.accesswidener",
+	"mixins": [
+		"trimsgalore.mixins.json",
+		{
+			"config": "trimsgalore.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"lambdynlights": ">=4.13.0"
+	}
+}

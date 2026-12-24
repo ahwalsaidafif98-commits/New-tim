@@ -1,0 +1,23 @@
+{
+	"parent": "trimsgalore:k10",
+	"display": {
+		"icon": {
+			"id": "minecraft:eye_armor_trim_smithing_template"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.k15.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.k15.description"
+		},
+		"frame": "goal"
+	},
+	"criteria": {
+		"known": {
+			"trigger": "trimsgalore:knowledge_count",
+			"conditions": {
+				"min": 15
+			}
+		}
+	}
+}

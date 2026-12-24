@@ -1,0 +1,56 @@
+{
+	"additive": "minecraft:slime_ball",
+	"special": true,
+	"effect": {
+		"type": "trimsgalore:slime",
+		"period_ticks": 60,
+		"band_px": 24,
+		"mix": 0.3
+	},
+	"params": {
+		"period_ticks": {
+			"type": "int",
+			"min": 4,
+			"max": 1200,
+			"default": 60
+		},
+		"band_px": {
+			"type": "float",
+			"min": 2,
+			"max": 256,
+			"default": 24
+		},
+		"direction": {
+			"type": "enum",
+			"values": [
+				"down",
+				"up"
+			],
+			"default": "down"
+		},
+		"shape": {
+			"type": "enum",
+			"values": [
+				"tri",
+				"sine",
+				"saw"
+			],
+			"default": "tri"
+		},
+		"mix": {
+			"type": "float",
+			"min": 0,
+			"max": 1,
+			"default": 0.3
+		},
+		"trim_brightness": {
+			"type": "float",
+			"min": 0,
+			"max": 1,
+			"default": 0
+		}
+	},
+	"description": {
+		"translate": "trimsgalore.style.slime"
+	}
+}

@@ -1,0 +1,54 @@
+plugins {
+	id 'java-library'
+	id 'net.neoforged.moddev' version "${moddev_version}"
+}
+
+neoForge {
+	// NeoForm only: vanilla 26.3 classes, no loader on the classpath.
+	neoFormVersion = neo_form_version
+	accessTransformers.from(file('src/main/resources/META-INF/accesstransformer.cfg').absolutePath)
+}
+
+repositories {
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = 'Sponge'
+				url = 'https://repo.spongepowered.org/repository/maven-public/'
+			}
+		}
+		filter { includeGroup 'org.spongepowered' }
+	}
+}
+
+dependencies {
+	// Compile only: each loader provides Mixin at runtime.
+	compileOnly "org.spongepowered:mixin:${mixin_version}"
+	compileOnly "io.github.llamalad7:mixinextras-common:${mixinextras_version}"
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
+
+// Each loader compiles these sources into its own jar (MultiLoader-Template pattern).
+configurations {
+	commonJava {
+		canBeResolved = false
+		canBeConsumed = true
+	}
+	commonResources {
+		canBeResolved = false
+		canBeConsumed = true
+	}
+}
+
+artifacts {
+	commonJava sourceSets.main.java.sourceDirectories.singleFile
+	commonResources sourceSets.main.resources.sourceDirectories.singleFile
+}

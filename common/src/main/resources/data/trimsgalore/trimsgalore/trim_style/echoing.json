@@ -1,0 +1,75 @@
+{
+	"additive": "minecraft:echo_shard",
+	"special": true,
+	"effect": {
+		"type": "trimsgalore:echoing",
+		"source": "minecraft:block/sculk"
+	},
+	"params": {
+		"breathing_speed": {
+			"type": "float",
+			"min": 0.1,
+			"max": 8,
+			"default": 2
+		},
+		"bloom_speed": {
+			"type": "float",
+			"min": 0.1,
+			"max": 8,
+			"default": 0.75
+		},
+		"bloom_life": {
+			"type": "int",
+			"min": 1,
+			"max": 400,
+			"default": 110
+		},
+		"bloom_color": {
+			"type": "enum",
+			"values": [
+				"lightest",
+				"palette"
+			],
+			"default": "lightest"
+		},
+		"bloom_shade": {
+			"type": "int",
+			"min": 0,
+			"max": 7,
+			"default": 0
+		},
+		"idle_pulse_ticks": {
+			"type": "int",
+			"min": 0,
+			"max": 1200,
+			"default": 80
+		},
+		"bloom_footsteps": {
+			"type": "int",
+			"min": 0,
+			"max": 1,
+			"default": 1
+		},
+		"bloom_sounds": {
+			"type": "int",
+			"min": 0,
+			"max": 1,
+			"default": 1
+		},
+		"bloom_attacks": {
+			"type": "int",
+			"min": 0,
+			"max": 1,
+			"default": 1
+		},
+		"bloom_hurt": {
+			"type": "int",
+			"min": 0,
+			"max": 1,
+			"default": 1
+		}
+	},
+	"description": {
+		"translate": "trimsgalore.style.echoing"
+	}
+}

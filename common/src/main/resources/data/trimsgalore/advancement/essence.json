@@ -1,0 +1,20 @@
+{
+	"parent": "trimsgalore:root",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:trim_shards"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.essence.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.essence.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"ground": {
+			"trigger": "trimsgalore:grind_trim"
+		}
+	}
+}

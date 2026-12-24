@@ -1,0 +1,35 @@
+{
+	"display": {
+		"icon": {
+			"id": "trimsgalore:written_trim_template"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.root.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.root.description"
+		},
+		"frame": "task",
+		"background": "minecraft:block/deepslate",
+		"show_toast": true,
+		"announce_to_chat": false
+	},
+	"rewards": {
+		"recipes": [
+			"trimsgalore:trimming_journal",
+			"trimsgalore:mortar_and_pestle"
+		]
+	},
+	"criteria": {
+		"template": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#trimsgalore:trim_templates"
+					}
+				]
+			}
+		}
+	}
+}

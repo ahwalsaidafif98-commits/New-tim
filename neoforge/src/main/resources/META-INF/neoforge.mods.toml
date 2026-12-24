@@ -1,0 +1,37 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "trimsgalore"
+version = "${version}"
+displayName = "Trims Galore"
+authors = "Mackle449"
+description = '''Overhauls armor trims: new patterns and materials, a trim rendering overhaul, and more trim functionality.'''
+iconFile = "assets/trimsgalore/icon.png"
+
+[[mixins]]
+config = "trimsgalore.mixins.json"
+
+[[mixins]]
+config = "trimsgalore.client.mixins.json"
+
+[[mixins]]
+config = "trimsgalore.neoforge.client.mixins.json"
+
+[[accessTransformers]]
+file = "META-INF/accesstransformer.cfg"
+
+[[dependencies.trimsgalore]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3.0.119,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.trimsgalore]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,26.4)"
+ordering = "NONE"
+side = "BOTH"

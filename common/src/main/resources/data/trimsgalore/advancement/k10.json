@@ -1,0 +1,23 @@
+{
+	"parent": "trimsgalore:k6",
+	"display": {
+		"icon": {
+			"id": "minecraft:rib_armor_trim_smithing_template"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.k10.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.k10.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"known": {
+			"trigger": "trimsgalore:knowledge_count",
+			"conditions": {
+				"min": 10
+			}
+		}
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"match": {
+		"predicates": {
+			"trimsgalore:trim": {
+				"glow": true
+			}
+		}
+	},
+	"luminance": 7,
+	"water_sensitive": false
+}

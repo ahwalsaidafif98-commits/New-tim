@@ -1,0 +1,56 @@
+{
+	"parent": "trimsgalore:dust",
+	"display": {
+		"icon": {
+			"id": "minecraft:iron_chestplate",
+			"components": {
+				"trimsgalore:trim": {
+					"pattern": "minecraft:coast",
+					"palette": {
+						"type": "blend",
+						"composition": [
+							{
+								"material": "minecraft:gold",
+								"weight": 840
+							}
+						]
+					}
+				}
+			}
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.trim.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.trim.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"trimmed": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": [
+					"trimsgalore:bolt_dust_trim",
+					"trimsgalore:coast_dust_trim",
+					"trimsgalore:dune_dust_trim",
+					"trimsgalore:eye_dust_trim",
+					"trimsgalore:flow_dust_trim",
+					"trimsgalore:host_dust_trim",
+					"trimsgalore:raiser_dust_trim",
+					"trimsgalore:rib_dust_trim",
+					"trimsgalore:sentry_dust_trim",
+					"trimsgalore:shaper_dust_trim",
+					"trimsgalore:silence_dust_trim",
+					"trimsgalore:snout_dust_trim",
+					"trimsgalore:spire_dust_trim",
+					"trimsgalore:tide_dust_trim",
+					"trimsgalore:vex_dust_trim",
+					"trimsgalore:ward_dust_trim",
+					"trimsgalore:wayfinder_dust_trim",
+					"trimsgalore:wild_dust_trim"
+				]
+			}
+		}
+	}
+}

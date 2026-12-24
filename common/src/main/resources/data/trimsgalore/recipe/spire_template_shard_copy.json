@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		" T ",
+		" B ",
+		"S S"
+	],
+	"key": {
+		"T": "minecraft:spire_armor_trim_smithing_template",
+		"B": "minecraft:purpur_block",
+		"S": "trimsgalore:trim_shards"
+	},
+	"result": {
+		"id": "minecraft:spire_armor_trim_smithing_template",
+		"count": 2
+	}
+}

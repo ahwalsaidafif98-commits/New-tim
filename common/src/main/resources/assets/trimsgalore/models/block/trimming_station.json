@@ -1,0 +1,12 @@
+{
+	"parent": "minecraft:block/cube",
+	"textures": {
+		"particle": "trimsgalore:block/trimming_station_north",
+		"up": "trimsgalore:block/trimming_station_top",
+		"down": "trimsgalore:block/trimming_station_bottom",
+		"north": "trimsgalore:block/trimming_station_north",
+		"east": "trimsgalore:block/trimming_station_east",
+		"south": "trimsgalore:block/trimming_station_south",
+		"west": "trimsgalore:block/trimming_station_west"
+	}
+}

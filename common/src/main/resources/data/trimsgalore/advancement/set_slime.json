@@ -1,0 +1,26 @@
+{
+	"parent": "trimsgalore:slime",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:trimming_dust",
+			"components": {
+				"trimsgalore:style": "trimsgalore:slime"
+			}
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.set_slime.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.set_slime.description"
+		},
+		"frame": "challenge"
+	},
+	"criteria": {
+		"set": {
+			"trigger": "trimsgalore:special_set",
+			"conditions": {
+				"style": "trimsgalore:slime"
+			}
+		}
+	}
+}

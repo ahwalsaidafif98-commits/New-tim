@@ -1,0 +1,26 @@
+{
+	"parent": "trimsgalore:portal",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:trimming_dust",
+			"components": {
+				"trimsgalore:style": "trimsgalore:gateway"
+			}
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.set_gateway.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.set_gateway.description"
+		},
+		"frame": "challenge"
+	},
+	"criteria": {
+		"set": {
+			"trigger": "trimsgalore:special_set",
+			"conditions": {
+				"style": "trimsgalore:gateway"
+			}
+		}
+	}
+}

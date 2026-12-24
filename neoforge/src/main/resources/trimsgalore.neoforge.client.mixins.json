@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "io.github.mackle449.trimsgalore.neoforge.mixin.client",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["ItemModelBakeMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

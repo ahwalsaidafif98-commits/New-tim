@@ -1,0 +1,38 @@
+{
+	"additive": "minecraft:magma_cream",
+	"special": true,
+	"effect": {
+		"type": "trimsgalore:magmatic"
+	},
+	"params": {
+		"source": {
+			"type": "enum",
+			"values": [
+				"flow",
+				"still"
+			],
+			"default": "flow"
+		},
+		"speed": {
+			"type": "float",
+			"min": 0.1,
+			"max": 16,
+			"default": 1
+		},
+		"lightest_shade": {
+			"type": "int",
+			"min": 0,
+			"max": 7,
+			"default": 0
+		},
+		"darkest_shade": {
+			"type": "int",
+			"min": 0,
+			"max": 7,
+			"default": 5
+		}
+	},
+	"description": {
+		"translate": "trimsgalore.style.magmatic"
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		" T ",
+		" B ",
+		"S S"
+	],
+	"key": {
+		"T": "minecraft:raiser_armor_trim_smithing_template",
+		"B": "minecraft:terracotta",
+		"S": "trimsgalore:trim_shards"
+	},
+	"result": {
+		"id": "minecraft:raiser_armor_trim_smithing_template",
+		"count": 2
+	}
+}

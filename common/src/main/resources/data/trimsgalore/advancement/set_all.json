@@ -1,0 +1,60 @@
+{
+	"parent": "trimsgalore:every",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:stylish_gem"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.set_all.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.set_all.description"
+		},
+		"frame": "challenge",
+		"hidden": true
+	},
+	"criteria": {
+		"slime": {
+			"trigger": "trimsgalore:special_set",
+			"conditions": {
+				"style": "trimsgalore:slime"
+			}
+		},
+		"pulsing": {
+			"trigger": "trimsgalore:special_set",
+			"conditions": {
+				"style": "trimsgalore:pulsing"
+			}
+		},
+		"twinkling": {
+			"trigger": "trimsgalore:special_set",
+			"conditions": {
+				"style": "trimsgalore:twinkling"
+			}
+		},
+		"magmatic": {
+			"trigger": "trimsgalore:special_set",
+			"conditions": {
+				"style": "trimsgalore:magmatic"
+			}
+		},
+		"echoing": {
+			"trigger": "trimsgalore:special_set",
+			"conditions": {
+				"style": "trimsgalore:echoing"
+			}
+		},
+		"gateway": {
+			"trigger": "trimsgalore:special_set",
+			"conditions": {
+				"style": "trimsgalore:gateway"
+			}
+		},
+		"voided": {
+			"trigger": "trimsgalore:special_set",
+			"conditions": {
+				"style": "trimsgalore:voided"
+			}
+		}
+	}
+}

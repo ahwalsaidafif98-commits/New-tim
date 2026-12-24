@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		" D ",
+		"S S",
+		" D "
+	],
+	"key": {
+		"D": "minecraft:diamond",
+		"S": "trimsgalore:trim_shards"
+	},
+	"result": {
+		"id": "trimsgalore:stylish_gem"
+	}
+}

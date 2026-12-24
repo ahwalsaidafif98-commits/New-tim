@@ -1,0 +1,7 @@
+{
+	"variants": {
+		"": {
+			"model": "trimsgalore:block/trimming_station"
+		}
+	}
+}

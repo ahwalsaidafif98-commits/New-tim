@@ -1,0 +1,15 @@
+{
+	"model": {
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "trimsgalore:block/mortar_and_pestle"
+			},
+			{
+				"type": "minecraft:model",
+				"model": "trimsgalore:block/mortar_pestle"
+			}
+		]
+	}
+}

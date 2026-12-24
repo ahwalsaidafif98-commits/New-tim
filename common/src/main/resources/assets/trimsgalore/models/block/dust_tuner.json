@@ -1,0 +1,12 @@
+{
+	"parent": "minecraft:block/cube",
+	"textures": {
+		"particle": "trimsgalore:block/dust_tuner_side",
+		"up": "trimsgalore:block/dust_tuner_top",
+		"down": "trimsgalore:block/dust_tuner_bottom",
+		"north": "trimsgalore:block/dust_tuner_side",
+		"south": "trimsgalore:block/dust_tuner_side",
+		"east": "trimsgalore:block/dust_tuner_side",
+		"west": "trimsgalore:block/dust_tuner_side"
+	}
+}

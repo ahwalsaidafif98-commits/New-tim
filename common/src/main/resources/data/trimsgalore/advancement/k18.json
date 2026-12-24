@@ -1,0 +1,23 @@
+{
+	"parent": "trimsgalore:k15",
+	"display": {
+		"icon": {
+			"id": "minecraft:silence_armor_trim_smithing_template"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.k18.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.k18.description"
+		},
+		"frame": "challenge"
+	},
+	"criteria": {
+		"known": {
+			"trigger": "trimsgalore:knowledge_count",
+			"conditions": {
+				"min": 18
+			}
+		}
+	}
+}

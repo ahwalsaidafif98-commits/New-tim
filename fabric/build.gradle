@@ -1,0 +1,199 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+base {
+	archivesName = 'trimsgalore'
+}
+
+// common's sources and resources compile into this jar (MultiLoader-Template's multiloader-loader.gradle, inline until A3).
+configurations {
+	commonJava {
+		canBeResolved = true
+	}
+	commonResources {
+		canBeResolved = true
+	}
+}
+
+loom {
+	accessWidenerPath = file("src/main/resources/trimsgalore.accesswidener")
+
+	mods {
+		"trimsgalore" {
+			sourceSet sourceSets.main
+		}
+	}
+
+	runs {
+		client {
+			// Fixed dev name: a random one is a new player (new UUID) per launch, so first-join rewards repeat.
+			programArgs "--username", "Dev"
+		}
+	}
+}
+
+// Dev only (-Pshaders): the dev client also loads Sodium + Iris (never in the jar) and gets Complementary Reimagined in
+// fabric/run/shaderpacks/ (gitignored; the pack is never committed). runClientGameTest -Pshaders runs only the shader check.
+def shaders = providers.gradleProperty("shaders").present
+def shaderpack = file("run/shaderpacks/ComplementaryReimagined_r5.10.zip")
+
+// Dev only (-Pldl): the game also loads LambDynamicLights (never in the jar). We only ship data for it
+// (assets/trimsgalore/dynamiclights/), so nothing compiles against it.
+def ldl = providers.gradleProperty("ldl").present
+
+repositories {
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = "Gegy"
+				url = "https://maven.gegy.dev/releases/"
+			}
+		}
+		filter {
+			includeGroupAndSubgroups "dev.lambdaurora"
+			includeGroup "io.github.queerbric"
+		}
+	}
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = "Modrinth"
+				url = "https://api.modrinth.com/maven"
+			}
+		}
+		filter { includeGroup "maven.modrinth" }
+	}
+}
+
+tasks.register("downloadShaderpack") {
+	description = "Downloads Complementary Reimagined into fabric/run/shaderpacks/."
+	def target = shaderpack
+	def source = "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip"
+	def sha1 = "ce5f303920c12f858c6b4c27a521fe7a1ba70aea"
+	outputs.file(target)
+	doLast {
+		byte[] bytes = new URI(source).toURL().bytes
+		def got = java.security.MessageDigest.getInstance("SHA-1").digest(bytes).encodeHex().toString()
+		if (got != sha1) {
+			throw new GradleException("Shader pack checksum mismatch: " + got)
+		}
+		target.parentFile.mkdirs()
+		target.bytes = bytes
+	}
+}
+
+if (shaders) {
+	tasks.matching { it.name in ["runClient", "runClientGameTest"] }.configureEach {
+		dependsOn "downloadShaderpack"
+	}
+}
+
+fabricApi {
+	// Adds a "gametest" source set and the runGameTest task (headless server GameTests).
+	configureTests {
+		createSourceSet = true
+		modId = "trimsgalore-gametest"
+		enableGameTests = true
+		enableClientGameTests = true
+		eula = true
+	}
+}
+
+// Dev only (-PsceneShots=<dir>): runClient builds the A3b match scene, saves its shots to <dir> and quits (DevSceneCapture).
+def sceneShots = providers.gradleProperty("sceneShots")
+if (sceneShots.present) {
+	loom.runs.matching { it.name == "client" }.configureEach {
+		vmArg "-Dtrimsgalore.sceneShots=${rootProject.file(sceneShots.get()).absolutePath}"
+		programArgs "--width", "1280", "--height", "720"
+	}
+}
+
+if (shaders) {
+	loom.runs.matching { it.name in ["clientGameTest", "client"] }.configureEach {
+		vmArg "-Dtrimsgalore.shaderpack=${shaderpack}"
+	}
+}
+
+dependencies {
+	commonJava project(path: ':common', configuration: 'commonJava')
+	commonResources project(path: ':common', configuration: 'commonResources')
+
+	if (shaders) {
+		runtimeOnly "maven.modrinth:sodium:bAZQdGpg" // mc26.3-0.9.2-fabric, what this Iris requires
+		runtimeOnly "maven.modrinth:iris:vTN4NRGW" // 1.11.7+26.3-fabric
+	}
+
+	if (ldl) {
+		runtimeOnly "dev.lambdaurora.lambdynamiclights:lambdynamiclights-runtime:${project.ldl_version}"
+	}
+
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	testImplementation platform('org.junit:junit-bom:5.11.4')
+	testImplementation 'org.junit.jupiter:junit-jupiter'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+processResources {
+	dependsOn(configurations.commonResources)
+	from(configurations.commonResources)
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.named('compileJava', JavaCompile) {
+	dependsOn(configurations.commonJava)
+	source(configurations.commonJava)
+}
+
+// sourcesJar is registered after this script runs, so match it by name.
+tasks.matching { it.name == 'sourcesJar' }.configureEach {
+	dependsOn(configurations.commonJava, configurations.commonResources)
+	from(configurations.commonJava)
+	from(configurations.commonResources)
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
+
+java {
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+test {
+	useJUnitPlatform()
+}
+
+jar {
+	def projectName = rootProject.name
+	inputs.property "projectName", projectName
+
+	from(rootProject.file("LICENSE")) {
+		rename { "${it}_$projectName"}
+	}
+}
+
+// Playtest datapacks (playtest/datapacks/*) are not shipped in the mod jar; this zips each into fabric/build/playtest/<name>.zip.
+def playtestZips = rootProject.file("playtest/datapacks").listFiles({ File f -> f.isDirectory() } as FileFilter).collect { dir ->
+	tasks.register("playtestPack_${dir.name}", Zip) {
+		from(dir)
+		destinationDirectory = layout.buildDirectory.dir("playtest")
+		archiveFileName = "${dir.name}.zip"
+	}
+}
+tasks.register("playtestPacks") {
+	group = "distribution"
+	description = "Zips the playtest datapacks into fabric/build/playtest/."
+	dependsOn playtestZips
+}

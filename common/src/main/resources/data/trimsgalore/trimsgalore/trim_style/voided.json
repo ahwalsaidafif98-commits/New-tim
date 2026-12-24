@@ -1,0 +1,71 @@
+{
+	"additive": "minecraft:dragon_breath",
+	"special": true,
+	"effect": {
+		"type": "trimsgalore:end_portal",
+		"brightness": 2
+	},
+	"params": {
+		"brightness": {
+			"type": "float",
+			"min": 0.1,
+			"max": 8,
+			"default": 2
+		},
+		"star_speed": {
+			"type": "float",
+			"min": 0.1,
+			"max": 8,
+			"default": 1
+		},
+		"nearest_shade": {
+			"type": "int",
+			"min": 0,
+			"max": 7,
+			"default": 0
+		},
+		"farthest_shade": {
+			"type": "int",
+			"min": 0,
+			"max": 7,
+			"default": 7
+		},
+		"star_scale": {
+			"type": "float",
+			"min": 0.25,
+			"max": 8,
+			"default": 1
+		},
+		"layer_min": {
+			"type": "int",
+			"min": 1,
+			"max": 15,
+			"default": 1
+		},
+		"layer_max": {
+			"type": "int",
+			"min": 1,
+			"max": 15,
+			"default": 15
+		},
+		"anchor": {
+			"type": "enum",
+			"values": [
+				"screen",
+				"armor"
+			],
+			"default": "screen"
+		},
+		"background": {
+			"type": "enum",
+			"values": [
+				"sky",
+				"end_sky"
+			],
+			"default": "sky"
+		}
+	},
+	"description": {
+		"translate": "trimsgalore.style.voided"
+	}
+}

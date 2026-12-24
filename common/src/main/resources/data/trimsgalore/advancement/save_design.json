@@ -1,0 +1,23 @@
+{
+	"parent": "trimsgalore:design",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:written_trim_template"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.save_design.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.save_design.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"journal_save": {
+			"trigger": "trimsgalore:journal_save",
+			"conditions": {
+				"kind": "design"
+			}
+		}
+	}
+}

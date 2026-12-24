@@ -1,0 +1,27 @@
+{
+	"parent": "trimsgalore:journal",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:mortar_and_pestle"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.mortar.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.mortar.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"mortar": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "trimsgalore:mortar_and_pestle"
+					}
+				]
+			}
+		}
+	}
+}

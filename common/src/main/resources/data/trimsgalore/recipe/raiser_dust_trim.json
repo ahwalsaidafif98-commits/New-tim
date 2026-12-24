@@ -1,0 +1,7 @@
+{
+	"type": "trimsgalore:smithing_dust_trim",
+	"template": "minecraft:raiser_armor_trim_smithing_template",
+	"base": "#minecraft:trimmable_armor",
+	"addition": "trimsgalore:trimming_dust",
+	"pattern": "minecraft:raiser"
+}

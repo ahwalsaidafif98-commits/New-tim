@@ -1,0 +1,27 @@
+{
+	"parent": "trimsgalore:root",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:blank_trim_template"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.blank.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.blank.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"blank": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "trimsgalore:blank_trim_template"
+					}
+				]
+			}
+		}
+	}
+}

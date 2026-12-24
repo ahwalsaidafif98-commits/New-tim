@@ -1,0 +1,34 @@
+{
+	"parent": "trimsgalore:nether",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:trimming_dust",
+			"components": {
+				"trimsgalore:dust": [
+					{
+						"material": "minecraft:amethyst",
+						"weight": 840
+					}
+				],
+				"trimsgalore:style": "trimsgalore:echoing"
+			}
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.echo.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.echo.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"ground": {
+			"trigger": "trimsgalore:grind_dust",
+			"conditions": {
+				"styles": [
+					"trimsgalore:echoing"
+				]
+			}
+		}
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"parent": "trimsgalore:blank",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:trimming_station"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.design.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.design.description"
+		},
+		"frame": "goal"
+	},
+	"criteria": {
+		"written": {
+			"trigger": "trimsgalore:write_design"
+		}
+	}
+}

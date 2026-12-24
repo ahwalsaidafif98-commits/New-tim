@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		" T ",
+		" B ",
+		"S S"
+	],
+	"key": {
+		"T": "minecraft:bolt_armor_trim_smithing_template",
+		"B": [
+			"minecraft:copper_block",
+			"minecraft:waxed_copper_block"
+		],
+		"S": "trimsgalore:trim_shards"
+	},
+	"result": {
+		"id": "minecraft:bolt_armor_trim_smithing_template",
+		"count": 2
+	}
+}

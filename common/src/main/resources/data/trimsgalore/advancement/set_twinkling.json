@@ -1,0 +1,26 @@
+{
+	"parent": "trimsgalore:nether",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:trimming_dust",
+			"components": {
+				"trimsgalore:style": "trimsgalore:twinkling"
+			}
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.set_twinkling.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.set_twinkling.description"
+		},
+		"frame": "challenge"
+	},
+	"criteria": {
+		"set": {
+			"trigger": "trimsgalore:special_set",
+			"conditions": {
+				"style": "trimsgalore:twinkling"
+			}
+		}
+	}
+}

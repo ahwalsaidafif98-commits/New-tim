@@ -1,0 +1,23 @@
+{
+	"parent": "trimsgalore:root",
+	"display": {
+		"icon": {
+			"id": "minecraft:wayfinder_armor_trim_smithing_template"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.k6.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.k6.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"known": {
+			"trigger": "trimsgalore:knowledge_count",
+			"conditions": {
+				"min": 6
+			}
+		}
+	}
+}

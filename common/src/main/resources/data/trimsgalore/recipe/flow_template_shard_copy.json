@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		" T ",
+		" B ",
+		"S S"
+	],
+	"key": {
+		"T": "minecraft:flow_armor_trim_smithing_template",
+		"B": "minecraft:breeze_rod",
+		"S": "trimsgalore:trim_shards"
+	},
+	"result": {
+		"id": "minecraft:flow_armor_trim_smithing_template",
+		"count": 2
+	}
+}

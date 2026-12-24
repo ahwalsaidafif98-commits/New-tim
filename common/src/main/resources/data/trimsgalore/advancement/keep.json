@@ -1,0 +1,23 @@
+{
+	"parent": "trimsgalore:journal",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:trimming_journal"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.keep.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.keep.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"saved": {
+			"trigger": "trimsgalore:journal_save",
+			"conditions": {
+				"kind": "dust"
+			}
+		}
+	}
+}

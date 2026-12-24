@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"G G",
+		" B ",
+		"GCG"
+	],
+	"key": {
+		"G": "trimsgalore:stylish_gem",
+		"B": "minecraft:smithing_table",
+		"C": "minecraft:comparator"
+	},
+	"result": {
+		"id": "trimsgalore:dust_tuner"
+	}
+}

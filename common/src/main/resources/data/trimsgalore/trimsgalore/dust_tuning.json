@@ -1,0 +1,12 @@
+{
+	"items_per_material": 1,
+	"mix_tolerance": 0.01,
+	"mix_lightness": 1,
+	"max_pigments": 3,
+	"max_count": 8,
+	"additive_count": 1,
+	"glow_item": "minecraft:glow_ink_sac",
+	"glow_count": 1,
+	"base_item": "trimsgalore:stylish_gem",
+	"base_count": 1
+}

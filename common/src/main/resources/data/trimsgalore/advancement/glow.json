@@ -1,0 +1,23 @@
+{
+	"parent": "trimsgalore:dust",
+	"display": {
+		"icon": {
+			"id": "minecraft:glow_ink_sac"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.glow.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.glow.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"ground": {
+			"trigger": "trimsgalore:grind_dust",
+			"conditions": {
+				"glow": true
+			}
+		}
+	}
+}

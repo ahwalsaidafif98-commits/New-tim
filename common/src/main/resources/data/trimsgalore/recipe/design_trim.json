@@ -1,0 +1,6 @@
+{
+	"type": "trimsgalore:smithing_design_trim",
+	"template": "trimsgalore:written_trim_template",
+	"base": "#minecraft:trimmable_armor",
+	"addition": "#trimsgalore:design_trim_additions"
+}

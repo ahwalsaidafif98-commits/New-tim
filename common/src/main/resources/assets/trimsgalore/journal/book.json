@@ -1,0 +1,586 @@
+{
+ "categories": [
+  {
+   "id": "journal",
+   "title": "screen.trimsgalore.journal.book.journal.title",
+   "icon": "trimsgalore:trimming_journal",
+   "level": 0,
+   "intro": "screen.trimsgalore.journal.book.journal.intro",
+   "entries": [
+    {
+     "id": "knowledge",
+     "title": "screen.trimsgalore.journal.book.journal.knowledge",
+     "icon": "minecraft:coast_armor_trim_smithing_template",
+     "level": 0,
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.journal.knowledge.0",
+       "pic": {
+        "kind": "item",
+        "item": "minecraft:coast_armor_trim_smithing_template"
+       }
+      }
+     ]
+    },
+    {
+     "id": "saved_dusts",
+     "title": "screen.trimsgalore.journal.book.journal.saved_dusts",
+     "icon": "trimsgalore:trimming_journal",
+     "level": 0,
+     "continues": true,
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.journal.saved_dusts.0",
+       "pic": {
+        "kind": "dust",
+        "palette": [
+         "#fff3b0",
+         "#ffd166",
+         "#f4a259",
+         "#e76f51",
+         "#c44536",
+         "#8e2c48",
+         "#5b1f4f",
+         "#32133f"
+        ],
+        "style": "pulsing"
+       }
+      }
+     ]
+    },
+    {
+     "id": "saved_designs",
+     "title": "screen.trimsgalore.journal.book.journal.saved_designs",
+     "icon": "trimsgalore:written_trim_template",
+     "level": "feature:trimming_station",
+     "continues": true,
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.journal.saved_designs.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dust",
+   "title": "screen.trimsgalore.journal.book.dust.title",
+   "icon": "trimsgalore:mortar_and_pestle",
+   "level": 0,
+   "intro": "screen.trimsgalore.journal.book.dust.intro",
+   "entries": [
+    {
+     "id": "mortar",
+     "title": "screen.trimsgalore.journal.book.dust.mortar",
+     "icon": "trimsgalore:mortar_and_pestle",
+     "level": 0,
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.dust.mortar.0"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:mortar_and_pestle"
+      }
+     ]
+    },
+    {
+     "id": "grinding",
+     "title": "screen.trimsgalore.journal.book.dust.grinding",
+     "icon": "minecraft:redstone",
+     "level": 0,
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.dust.grinding.0",
+       "pic": {
+        "kind": "dust",
+        "materials": {
+         "diamond": 1,
+         "amethyst": 2
+        }
+       }
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:mortar/blend"
+      }
+     ]
+    },
+    {
+     "id": "armor",
+     "title": "screen.trimsgalore.journal.book.dust.armor",
+     "icon": "minecraft:iron_chestplate",
+     "level": 0,
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.dust.armor.0"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:dust_trim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shards",
+   "title": "screen.trimsgalore.journal.book.shards.title",
+   "icon": "trimsgalore:trim_shards",
+   "level": 0,
+   "intro": "screen.trimsgalore.journal.book.shards.intro",
+   "entries": [
+    {
+     "id": "grind",
+     "title": "screen.trimsgalore.journal.book.shards.grind",
+     "icon": "minecraft:grindstone",
+     "level": 0,
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.shards.grind.0"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:trim_shards"
+      }
+     ]
+    },
+    {
+     "id": "gem",
+     "title": "screen.trimsgalore.journal.book.shards.gem",
+     "icon": "trimsgalore:stylish_gem",
+     "level": "special",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.shards.gem.0"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:stylish_gem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "styles",
+   "title": "screen.trimsgalore.journal.book.styles.title",
+   "icon": "minecraft:slime_ball",
+   "level": "styles",
+   "intro": "screen.trimsgalore.journal.book.styles.intro",
+   "entries": [
+    {
+     "id": "slime",
+     "title": "screen.trimsgalore.journal.book.styles.slime",
+     "icon": "minecraft:slime_ball",
+     "level": "styles",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.styles.slime.0",
+       "pic": {
+        "kind": "armor",
+        "materials": {
+         "emerald": 1
+        },
+        "style": "slime"
+       }
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:mortar/style/slime"
+      }
+     ]
+    },
+    {
+     "id": "pulsing",
+     "title": "screen.trimsgalore.journal.book.styles.pulsing",
+     "icon": "minecraft:blaze_powder",
+     "level": "styles",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.styles.pulsing.0",
+       "pic": {
+        "kind": "armor",
+        "materials": {
+         "gold": 1
+        },
+        "style": "pulsing"
+       }
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:mortar/style/pulsing"
+      }
+     ]
+    },
+    {
+     "id": "twinkling",
+     "title": "screen.trimsgalore.journal.book.styles.twinkling",
+     "icon": "minecraft:glowstone_dust",
+     "level": "styles",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.styles.twinkling.0",
+       "pic": {
+        "kind": "armor",
+        "materials": {
+         "lapis": 1
+        },
+        "style": "twinkling"
+       }
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:mortar/style/twinkling"
+      }
+     ]
+    },
+    {
+     "id": "magmatic",
+     "title": "screen.trimsgalore.journal.book.styles.magmatic",
+     "icon": "minecraft:magma_cream",
+     "level": "styles",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.styles.magmatic.0",
+       "pic": {
+        "kind": "armor",
+        "materials": {
+         "redstone": 1
+        },
+        "style": "magmatic"
+       }
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:mortar/style/magmatic"
+      }
+     ]
+    },
+    {
+     "id": "echoing",
+     "title": "screen.trimsgalore.journal.book.styles.echoing",
+     "icon": "minecraft:echo_shard",
+     "level": "styles",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.styles.echoing.0",
+       "pic": {
+        "kind": "armor",
+        "materials": {
+         "amethyst": 1
+        },
+        "style": "echoing"
+       }
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:mortar/style/echoing"
+      }
+     ]
+    },
+    {
+     "id": "gateway",
+     "title": "screen.trimsgalore.journal.book.styles.gateway",
+     "icon": "minecraft:nether_star",
+     "level": "styles",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.styles.gateway.0",
+       "pic": {
+        "kind": "armor",
+        "materials": {
+         "diamond": 1
+        },
+        "style": "gateway"
+       }
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:mortar/style/gateway"
+      }
+     ]
+    },
+    {
+     "id": "voided",
+     "title": "screen.trimsgalore.journal.book.styles.voided",
+     "icon": "minecraft:dragon_breath",
+     "level": "styles",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.styles.voided.0",
+       "pic": {
+        "kind": "armor",
+        "materials": {
+         "diamond": 1
+        },
+        "style": "voided"
+       }
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:mortar/style/voided"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "station",
+   "title": "screen.trimsgalore.journal.book.station.title",
+   "icon": "trimsgalore:trimming_station",
+   "level": "feature:trimming_station",
+   "intro": "screen.trimsgalore.journal.book.station.intro",
+   "entries": [
+    {
+     "id": "build",
+     "title": "screen.trimsgalore.journal.book.station.build",
+     "icon": "trimsgalore:trimming_station",
+     "level": "feature:trimming_station",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.station.build.0"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:trimming_station"
+      }
+     ]
+    },
+    {
+     "id": "blank",
+     "title": "screen.trimsgalore.journal.book.station.blank",
+     "icon": "trimsgalore:blank_trim_template",
+     "level": "feature:trimming_station",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.station.blank.0"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:blank_trim_template"
+      }
+     ]
+    },
+    {
+     "id": "draw",
+     "title": "screen.trimsgalore.journal.book.station.draw",
+     "icon": "trimsgalore:trimming_station",
+     "level": "feature:trimming_station",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.station.draw.0"
+      }
+     ]
+    },
+    {
+     "id": "write",
+     "title": "screen.trimsgalore.journal.book.station.write",
+     "icon": "trimsgalore:written_trim_template",
+     "level": "feature:trimming_station",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.station.write.0"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:copy_trim_template"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:design_trim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tuner",
+   "title": "screen.trimsgalore.journal.book.tuner.title",
+   "icon": "trimsgalore:dust_tuner",
+   "icon_fallback": "minecraft:smithing_table",
+   "level": "feature:dust_tuner",
+   "intro": "screen.trimsgalore.journal.book.tuner.intro",
+   "entries": [
+    {
+     "id": "build",
+     "title": "screen.trimsgalore.journal.book.tuner.build",
+     "icon": "trimsgalore:dust_tuner",
+     "level": "feature:dust_tuner",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.tuner.build.0"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:dust_tuner"
+      }
+     ],
+     "icon_fallback": "minecraft:smithing_table"
+    },
+    {
+     "id": "shades",
+     "title": "screen.trimsgalore.journal.book.tuner.shades",
+     "icon": "trimsgalore:dust_tuner",
+     "level": "feature:dust_tuner",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.tuner.shades.0",
+       "pic": {
+        "kind": "dust",
+        "palette": [
+         "#fff3b0",
+         "#ffd166",
+         "#f4a259",
+         "#e76f51",
+         "#c44536",
+         "#8e2c48",
+         "#5b1f4f",
+         "#32133f"
+        ]
+       }
+      }
+     ],
+     "icon_fallback": "minecraft:smithing_table"
+    },
+    {
+     "id": "bill",
+     "title": "screen.trimsgalore.journal.book.tuner.bill",
+     "icon": "trimsgalore:stylish_gem",
+     "level": "feature:dust_tuner",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.tuner.bill.0"
+      }
+     ]
+    },
+    {
+     "id": "retune",
+     "title": "screen.trimsgalore.journal.book.tuner.retune",
+     "icon": "trimsgalore:dust_tuner",
+     "icon_fallback": "minecraft:smithing_table",
+     "level": "feature:dust_tuner",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.tuner.retune.0"
+      }
+     ]
+    },
+    {
+     "id": "advanced",
+     "title": "screen.trimsgalore.journal.book.tuner.advanced",
+     "icon": "minecraft:nether_star",
+     "level": "feature:dust_tuner",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.tuner.advanced.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "extras",
+   "icon": "minecraft:coal",
+   "level": 0,
+   "title": "screen.trimsgalore.journal.book.extras.title",
+   "intro": "screen.trimsgalore.journal.book.extras.intro",
+   "entries": [
+    {
+     "id": "coal",
+     "title": "screen.trimsgalore.journal.book.extras.coal",
+     "icon": "minecraft:coal",
+     "level": 0,
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.extras.coal.0",
+       "pic": {
+        "kind": "item",
+        "item": "minecraft:coal"
+       }
+      }
+     ]
+    },
+    {
+     "id": "glow",
+     "title": "screen.trimsgalore.journal.book.extras.glow",
+     "icon": "minecraft:glow_ink_sac",
+     "level": "glow",
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.extras.glow.0",
+       "pic": {
+        "kind": "armor",
+        "materials": {
+         "emerald": 1
+        }
+       }
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:mortar/glow"
+      }
+     ]
+    },
+    {
+     "id": "copies",
+     "title": "screen.trimsgalore.journal.book.extras.copies",
+     "icon": "minecraft:cobblestone",
+     "level": 0,
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.extras.copies.0"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:template_shard_copy"
+      }
+     ]
+    },
+    {
+     "id": "journal",
+     "title": "screen.trimsgalore.journal.book.extras.journal",
+     "icon": "trimsgalore:trimming_journal",
+     "level": 0,
+     "pages": [
+      {
+       "type": "text",
+       "text": "screen.trimsgalore.journal.book.extras.journal.0"
+      },
+      {
+       "type": "recipe",
+       "recipe": "trimsgalore:trimming_journal"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

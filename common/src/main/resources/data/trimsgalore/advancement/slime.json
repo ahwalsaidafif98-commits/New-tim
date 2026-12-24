@@ -1,0 +1,34 @@
+{
+	"parent": "trimsgalore:dust",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:trimming_dust",
+			"components": {
+				"trimsgalore:dust": [
+					{
+						"material": "minecraft:emerald",
+						"weight": 840
+					}
+				],
+				"trimsgalore:style": "trimsgalore:slime"
+			}
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.slime.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.slime.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"ground": {
+			"trigger": "trimsgalore:grind_dust",
+			"conditions": {
+				"styles": [
+					"trimsgalore:slime"
+				]
+			}
+		}
+	}
+}

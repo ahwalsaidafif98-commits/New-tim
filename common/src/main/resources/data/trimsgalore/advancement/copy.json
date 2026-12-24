@@ -1,0 +1,30 @@
+{
+	"parent": "trimsgalore:design",
+	"display": {
+		"icon": {
+			"id": "trimsgalore:written_trim_template"
+		},
+		"title": {
+			"translate": "advancements.trimsgalore.copy.title"
+		},
+		"description": {
+			"translate": "advancements.trimsgalore.copy.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"copied": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": [
+					"trimsgalore:copy_trim_template"
+				],
+				"ingredients": [
+					{
+						"items": "trimsgalore:written_trim_template"
+					}
+				]
+			}
+		}
+	}
+}
