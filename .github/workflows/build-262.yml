@@ -2,7 +2,7 @@ name: Build 26.2 Fabric
 on:
   workflow_dispatch:
   push:
-    paths: ['.github/workflows/build-262.yml']
+    branches: [main]
 
 jobs:
   build:

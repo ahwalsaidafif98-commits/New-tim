@@ -197,3 +197,7 @@ tasks.register("playtestPacks") {
 	description = "Zips the playtest datapacks into fabric/build/playtest/."
 	dependsOn playtestZips
 }
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.compilerArgs << '-Xmaxerrs' << '5000'
+}
