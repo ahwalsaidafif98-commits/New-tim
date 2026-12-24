@@ -1,0 +1,28 @@
+name: Build Kristal Void 26.2
+on:
+  push:
+    branches: [kristal-end-26.2]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: '25'}
+      - run: bash ./gradlew build
+      - uses: actions/upload-artifact@v4
+        with: {name: kristalvoid-26.2, path: build/libs/*.jar}
+      - name: Uji server
+        run: |
+          mkdir -p run
+          echo "eula=true" > run/eula.txt
+          printf 'online-mode=false\nlevel-seed=123\n' > run/server.properties
+          (sleep 100
+           echo "execute in minecraft:the_end run locate biome kristalvoid:dataran_kristal_end"
+           echo "execute in minecraft:the_end run forceload add 1500 1500 1650 1650"
+           sleep 45
+           echo "stop") | timeout 400 bash ./gradlew runServer --no-daemon 2>&1 | tee server.log
+          echo "===== HASIL"
+          grep -nE "ERROR|Exception|Couldn't|Failed|Parsing error|nearest|Done \(|force loaded|chunks" server.log | head -60
+          grep -q "nearest kristalvoid:dataran_kristal_end" server.log
