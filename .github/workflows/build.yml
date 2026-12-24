@@ -2,6 +2,8 @@ name: Build Crystal Damn 26.2
 on:
   push:
     branches: [kristal-end-26.2]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -26,3 +28,10 @@ jobs:
           echo "===== HASIL"
           grep -nE "WARN.*crystaldamn|ERROR|Exception|Couldn't|Failed|Parsing error|nearest|Done \(|force loaded|chunks" server.log | head -60
           grep -q "nearest crystaldamn:dataran_kristal_end" server.log
+      - name: Simpan jar ke dist/
+        run: |
+          mkdir -p dist && cp build/libs/*.jar dist/
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add -f dist
+          git commit -m "Jar hasil build [skip ci]" && git push
